@@ -1201,5 +1201,13 @@
     "releaseDate": "2026-10-08",
     "notes": "A single Gemini agent for businesses that handles research, writing, and coding from one prompt box and keeps working in the cloud on long tasks. Works across Google Workspace, Microsoft 365, and Slack, starting in private preview for enterprise customers.",
     "link": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/"
+  },
+  {
+    "id": "google-search-ai-mode-ads-global-2026",
+    "provider": "Google Search",
+    "model": "Ads in AI Mode — Global Expansion & Multi-Turn Ads",
+    "releaseDate": "2026-10-28",
+    "notes": "Ads in AI Mode now run in 10 more countries, including Australia, Canada, India and Singapore, with Brazil, Mexico and the UK planned next. In the US, ads can now also show on answers to follow-up questions.",
+    "link": "https://blog.google/intl/en-africa/products/ads-in-ai-mode-expand-to-new-markets/"
   }
 ]
