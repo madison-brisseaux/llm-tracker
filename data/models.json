@@ -2,7 +2,7 @@
   {
     "id": "deepseek-v4flash-0731-2026",
     "provider": "DeepSeek",
-    "model": "DeepSeek V4-Flash (0731 Official Release)",
+    "model": "DeepSeek V4-Flash",
     "releaseDate": "2026-07-31",
     "notes": "DeepSeek retrained its V4-Flash model with an improved training pipeline focused on coding, AI agents, and tool use. The updated version now outperforms DeepSeek's own larger V4-Pro model on agent and coding tasks, with no price change for existing API users.",
     "link": "https://api-docs.deepseek.com/updates/"
@@ -202,7 +202,7 @@
   {
     "id": "anthropic-claude35sonnet-oct-2024",
     "provider": "Anthropic",
-    "model": "Claude 3.5 Sonnet (v2)",
+    "model": "Claude 3.5 Sonnet",
     "releaseDate": "2024-10-22",
     "notes": "Upgraded Sonnet with meaningfully better coding skills and a new ability to control a computer — click buttons, fill forms, navigate a browser — making it one of the first models capable of acting as a true computer-use agent.",
     "link": "https://www.anthropic.com/news/3-5-models-and-computer-use"
@@ -226,7 +226,7 @@
   {
     "id": "google-gemini20flash-exp-2024",
     "provider": "Google",
-    "model": "Gemini 2.0 Flash (Experimental)",
+    "model": "Gemini 2.0 Flash",
     "releaseDate": "2024-12-11",
     "notes": "The first Gemini 2.0 model — faster than its predecessor while adding the ability to understand and generate images, audio, and text together. Early preview of Google's new generation of AI.",
     "link": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
@@ -266,7 +266,7 @@
   {
     "id": "google-gemini20pro-exp-2025",
     "provider": "Google",
-    "model": "Gemini 2.0 Pro (Experimental)",
+    "model": "Gemini 2.0 Pro",
     "releaseDate": "2025-02-05",
     "notes": "Google's most capable Gemini 2.0 model. Handles very long, complex tasks and can read extremely lengthy documents. Connects to Google Search and can run code directly.",
     "link": "https://blog.google/products/gemini/gemini-2-flash-family/"
@@ -282,7 +282,7 @@
   {
     "id": "google-gemini25pro-preview-2025",
     "provider": "Google",
-    "model": "Gemini 2.5 Pro (Preview)",
+    "model": "Gemini 2.5 Pro",
     "releaseDate": "2025-03-25",
     "notes": "Google's most advanced reasoning model at the time. Natively understands text, images, audio, and video together. Topped independent AI leaderboards shortly after release.",
     "link": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/"
@@ -461,8 +461,7 @@
     "model": "Gemini 3 Flash",
     "releaseDate": "2025-12-17",
     "notes": "Gemini 3 Pro's reasoning capabilities in a faster, cheaper package. Became the default model in the Gemini app — Google's answer to making advanced AI accessible for everyday use.",
-    "link": "https://techcrunch.com/2025/12/17/google-launches-gemini-3-flash-makes-it-the-default-model-in-the-gemini-app/",
-    "freeDefault": true
+    "link": "https://techcrunch.com/2025/12/17/google-launches-gemini-3-flash-makes-it-the-default-model-in-the-gemini-app/"
   },
   {
     "id": "openai-gpt53codex-2026",
@@ -571,7 +570,7 @@
   {
     "id": "google-search-ai-mode-global-2025",
     "provider": "Google Search",
-    "model": "AI Mode (Global)",
+    "model": "AI Mode",
     "releaseDate": "2025-12-01",
     "notes": "AI Mode expanded from the US to 180+ countries, making Google's conversational search experience available worldwide. Advanced features like Deep Search and personal Gmail/Photos integration require a Google AI Pro subscription.",
     "link": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
@@ -587,7 +586,7 @@
   {
     "id": "google-search-search-live-global-2026",
     "provider": "Google Search",
-    "model": "Search Live (Global)",
+    "model": "Search Live",
     "releaseDate": "2026-03-26",
     "notes": "Google's camera-powered AI search went global — available in 200+ countries. Point your phone at anything and have a real-time back-and-forth conversation about what the camera sees. Powered by Gemini 3.1 Flash Live for natural, fluid voice responses.",
     "link": "https://techcrunch.com/2026/03/26/google-is-launching-search-live-globally/"
@@ -704,8 +703,7 @@
     "model": "GPT-5.5 Instant",
     "releaseDate": "2026-05-05",
     "notes": "The new default model for all ChatGPT users, replacing GPT-5.3 Instant. Produces 52% fewer hallucinations than its predecessor and gives more accurate, concise answers across everyday tasks — better at photos, STEM questions, and knowing when to search the web. Can draw on past conversations, files, and Gmail for more personally relevant responses.",
-    "link": "https://openai.com/index/gpt-5-5-instant/",
-    "freeDefault": true
+    "link": "https://openai.com/index/gpt-5-5-instant/"
   },
   {
     "id": "openai-chatgpt-for-clinicians-2026",
@@ -746,7 +744,6 @@
     "releaseDate": "2026-05-19",
     "notes": "Google's newest Flash-tier model. Designed for complex, long-horizon agent and coding tasks — delivers frontier-level performance at Flash speed. Now the default model powering AI Mode in Search. Gemini 3.5 Pro is in internal use with a broader rollout planned.",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
-    "aiModeDefault": true,
     "analysisLink": "https://www.evertune.ai/resources/insights-on-ai/what-googles-ai-search-changes-mean-for-brand-visibility"
   },
   {
@@ -844,7 +841,7 @@
   {
     "id": "openai-gpt56-sol-2026",
     "provider": "OpenAI",
-    "model": "GPT-5.6 (Sol, Terra, Luna)",
+    "model": "GPT-5.6",
     "releaseDate": "2026-06-26",
     "notes": "OpenAI previewed its next model family as three tiers instead of one flagship: Sol (most capable), Terra (balanced, everyday use), and Luna (fastest and cheapest). Access is currently limited to a small set of trusted partners via the API and Codex, with broader availability planned in the coming weeks.",
     "link": "https://openai.com/index/previewing-gpt-5-6-sol/"
@@ -855,8 +852,7 @@
     "model": "Claude Sonnet 5",
     "releaseDate": "2026-06-30",
     "notes": "Anthropic's most agentic Sonnet model yet, with performance close to Opus 4.8 at a much lower price. Now the default model for Free and Pro plans, and available to Max, Team, Enterprise, and API users.",
-    "link": "https://www.anthropic.com/news/claude-sonnet-5",
-    "freeDefault": true
+    "link": "https://www.anthropic.com/news/claude-sonnet-5"
   },
   {
     "id": "openai-gpt56-terra-2026",
@@ -877,7 +873,7 @@
   {
     "id": "anthropic-claude-mythos5-restored-2026",
     "provider": "Anthropic",
-    "model": "Claude Mythos 5 (access restored)",
+    "model": "Claude Mythos 5",
     "releaseDate": "2026-07-01",
     "notes": "Access to Claude Mythos 5 was restored for a set of approved US organizations after the US government lifted export controls that had briefly paused availability following the model's June launch.",
     "link": "https://www.anthropic.com/news/redeploying-fable-5"
@@ -909,7 +905,7 @@
   {
     "id": "google-search-ai-mode-connected-apps-2026",
     "provider": "Google Search",
-    "model": "AI Mode Connected Apps (Instacart, Canva, YouTube Music)",
+    "model": "AI Mode Connected Apps",
     "releaseDate": "2026-07-16",
     "notes": "AI Mode can now connect to Instacart, Canva, and YouTube Music to take actions like adding groceries to a cart, drafting a design, or building a playlist, joining its existing Gmail, Photos, Drive, and Calendar connections.",
     "link": "https://techcrunch.com/2026/07/16/googles-ai-mode-now-lets-you-link-and-interact-with-select-apps/"
@@ -917,7 +913,7 @@
   {
     "id": "google-search-ai-default-all-queries-2026",
     "provider": "Google Search",
-    "model": "AI Overviews By Default (AI Answers for Every Query)",
+    "model": "AI Overviews By Default",
     "releaseDate": "2026-07-10",
     "notes": "Gemini 3.5 Flash now writes an AI answer for every Google Search query by default worldwide, not just in the opt-in AI Mode tab, pushing the traditional list of ranked links further down the page. Completes the rollout Google announced at I/O in May.",
     "link": "https://www.techtimes.com/articles/320298/20260713/google-replaced-its-default-search-ai-how-get-blue-links-back.htm"
@@ -935,8 +931,9 @@
     "provider": "Google",
     "model": "Gemini 3.5 Flash-Lite",
     "releaseDate": "2026-07-21",
-    "notes": "Google's most budget-friendly Gemini model, built for high-volume, low-latency work like agentic search and document processing. Rolling out in the Gemini API and Google Search.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
+    "notes": "Google's most budget-friendly Gemini model, built for high-volume, low-latency work like agentic search and document processing. Since October it answers most prompts for free Gemini app users, whose chats are routed automatically and only sometimes sent to a larger model.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+    "freeDefault": true
   },
   {
     "id": "google-gemini35flashcyber-2026",
@@ -949,7 +946,7 @@
   {
     "id": "deepseek-v4-ga-2026",
     "provider": "DeepSeek",
-    "model": "DeepSeek V4 (General Availability)",
+    "model": "DeepSeek V4",
     "releaseDate": "2026-07-20",
     "notes": "DeepSeek moved V4 out of preview into full general availability, adding stronger agentic capabilities, math reasoning, and code generation on top of the April preview. New peak/off-peak API pricing also took effect, and the legacy deepseek-chat and deepseek-reasoner endpoints were retired on July 24.",
     "link": "https://tech-insider.org/au/deepseek-v4-general-availability-2026/"
@@ -965,7 +962,7 @@
   {
     "id": "meta-muse-spark12-2026",
     "provider": "Meta",
-    "model": "Muse Spark 1.2 & Muse Code (Beta)",
+    "model": "Muse Spark 1.2 & Muse Code",
     "releaseDate": "2026-08-05",
     "notes": "Meta Superintelligence Labs released an updated coding-focused model plus Muse Code, a new beta terminal-based coding agent built to plan, execute, debug, and complete software projects with minimal human oversight. Pricing is unchanged from the prior version.",
     "link": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2"
@@ -973,7 +970,7 @@
   {
     "id": "deepseek-v4pro-0813-2026",
     "provider": "DeepSeek",
-    "model": "DeepSeek V4-Pro (0813 Official Release)",
+    "model": "DeepSeek V4-Pro",
     "releaseDate": "2026-08-12",
     "notes": "DeepSeek's flagship V4-Pro model graduated from preview to full production after a nearly four-month preview period, with no changes to API pricing or integration for existing users.",
     "link": "https://www.unite.ai/deepseek-ships-v4-pro-as-its-flagship-model-leaves-preview/"
@@ -1045,7 +1042,7 @@
   {
     "id": "google-search-ai-overviews-gmail-global-2026",
     "provider": "Google Search",
-    "model": "AI Overviews in Gmail (Global)",
+    "model": "AI Overviews in Gmail",
     "releaseDate": "2026-09-21",
     "notes": "Google finished taking AI Overviews in Gmail search worldwide, moving it past the earlier US-only launch to paid plans everywhere with Gmail set to English. The rollout reached Scheduled Release Workspace domains on September 21.",
     "link": "https://workspaceupdates.googleblog.com/2026/09/gmail-searchs-ai-overviews-now-available-globally.html"
@@ -1071,8 +1068,9 @@
     "provider": "OpenAI",
     "model": "GPT-6 Luna",
     "releaseDate": "2026-09-22",
-    "notes": "The lowest-cost model in the GPT-6 lineup, tuned for fast responses and high-volume use. It is available to ChatGPT Free and Go users and rolls out across Codex and the API alongside GPT-6 Sol.",
-    "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+    "notes": "The lowest-cost model in the GPT-6 lineup, tuned for fast responses and high-volume use. It is the default model for ChatGPT Free and Go users and is also available in Codex and the API alongside GPT-6 Sol.",
+    "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "freeDefault": true
   },
   {
     "id": "anthropic-claude-sonnet55-2026",
@@ -1080,7 +1078,8 @@
     "model": "Claude Sonnet 5.5",
     "releaseDate": "2026-09-28",
     "notes": "Anthropic's new mid-tier model in the 5.5 family, aimed at everyday work like coding fixes, documents, slides and spreadsheets. It runs noticeably faster and cheaper per task than Sonnet 5, and Anthropic says Haiku 5.5 will follow in the coming weeks.",
-    "link": "https://9to5mac.com/2026/09/28/anthropic-upgrades-claude-with-new-sonnet-5-5-model-details-here/"
+    "link": "https://9to5mac.com/2026/09/28/anthropic-upgrades-claude-with-new-sonnet-5-5-model-details-here/",
+    "freeDefault": true
   },
   {
     "id": "openai-gpt61-sol-2026",
@@ -1101,7 +1100,7 @@
   {
     "id": "google-search-ai-mode-info-monitoring-global-2026",
     "provider": "Google Search",
-    "model": "AI Mode Information Monitoring (Global Rollout)",
+    "model": "AI Mode Information Monitoring",
     "releaseDate": "2026-09-28",
     "notes": "Anyone can now ask AI Mode to keep watch on something — like new local restaurants, events, or back-in-stock and price-drop alerts — and Search will keep checking the web and notify them. Previously limited to Google AI Pro and Ultra subscribers.",
     "link": "https://www.seroundtable.com/google-ai-mode-monitoring-capabilities-42179.html"
@@ -1117,7 +1116,7 @@
   {
     "id": "openai-gpt6-intelligent-ui-2026",
     "provider": "OpenAI",
-    "model": "GPT-6 & Intelligent UI in ChatGPT (All Users)",
+    "model": "GPT-6 & Intelligent UI in ChatGPT",
     "releaseDate": "2026-10-07",
     "notes": "GPT-6 is now the default in ChatGPT chat for everyone, with paid plans on GPT-6 Sol and Free and Go users on GPT-6 Luna. A new Intelligent UI lets answers mix text with charts, maps, buttons, forms and small on-the-spot tools like calculators, and web-search answers start noticeably faster.",
     "link": "https://openai.com/index/gpt-6-for-everyone/"
@@ -1133,7 +1132,7 @@
   {
     "id": "google-gemini4-argon-ga-2026",
     "provider": "Google",
-    "model": "Gemini 4 Argon (General Availability)",
+    "model": "Gemini 4 Argon",
     "releaseDate": "2026-10-13",
     "notes": "Google's newest frontier model is now broadly available, after launching only to vetted cyber defenders. Developers and enterprises can use it through the paid Gemini API, AI Studio and Google Cloud, and Google AI Pro and Ultra subscribers get it in the Gemini app and AI Mode in Search.",
     "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/"
@@ -1173,7 +1172,7 @@
   {
     "id": "deepseek-v41flash-1017-2026",
     "provider": "DeepSeek",
-    "model": "DeepSeek V4.1-Flash (1017 Update)",
+    "model": "DeepSeek V4.1-Flash",
     "releaseDate": "2026-10-17",
     "notes": "A refreshed version of V4.1-Flash that finishes tasks faster with shorter answers, at the same API price. It's live in DeepSeek's apps and API, with open weights under the MIT license.",
     "link": "https://siliconangle.com/2026/10/18/deepseek-releases-updated-v4-1-flash-model-it-says-completes-tasks-faster/"
@@ -1181,7 +1180,7 @@
   {
     "id": "anthropic-claude-duet-2026",
     "provider": "Anthropic",
-    "model": "Claude Duet (Research Preview)",
+    "model": "Claude Duet",
     "releaseDate": "2026-10-21",
     "notes": "A new app where Claude works as a proactive agent in the background, watching your connected apps and asking for approval before important actions. Waitlist-based preview for US Pro and Max subscribers on iOS, Android, and claude.ai.",
     "link": "https://claude.com/resources/articles/claude-duet"
@@ -1189,7 +1188,7 @@
   {
     "id": "anthropic-claude-code-review-ga-2026",
     "provider": "Anthropic",
-    "model": "Claude Code Review (General Availability)",
+    "model": "Claude Code Review",
     "releaseDate": "2026-10-15",
     "notes": "Claude's automated pull-request reviews leave research preview for Team and Enterprise plans, running about three times faster with Quick, Standard, or Deep review settings per repository.",
     "link": "https://claude.com/blog/code-review-is-now-generally-available"
@@ -1209,5 +1208,118 @@
     "releaseDate": "2026-10-28",
     "notes": "Ads in AI Mode now run in 10 more countries, including Australia, Canada, India and Singapore, with Brazil, Mexico and the UK planned next. In the US, ads can now also show on answers to follow-up questions.",
     "link": "https://blog.google/intl/en-africa/products/ads-in-ai-mode-expand-to-new-markets/"
+  },
+  {
+    "id": "google-gemini4-carbon-2026",
+    "provider": "Google",
+    "model": "Gemini 4 Carbon",
+    "releaseDate": "2026-10-28",
+    "notes": "Google's new top model, built for cybersecurity and long-running agent tasks. It went to vetted cyber defenders first, with wider access for developers, businesses and consumers coming later.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+  },
+  {
+    "id": "google-search-guided-learning-k12-2026",
+    "provider": "Google Search",
+    "model": "Guided Learning in Search & K-12 AI Controls",
+    "releaseDate": "2026-11-03",
+    "notes": "Search now gives students step-by-step Guided Learning help instead of direct answers. For K-12 student accounts, Gemini and Search are off by default until a school turns them on, and turning on Search also turns on its built-in AI Overviews and AI Mode.",
+    "link": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/"
+  },
+  {
+    "id": "openai-chatgpt-images-26-2026",
+    "provider": "OpenAI",
+    "model": "Images 2.6",
+    "releaseDate": "2026-11-04",
+    "notes": "OpenAI's new image generation is live in ChatGPT and Codex for every plan, including Free, with two API models: Flare for speed and Sunburst for detail and consistent edits. It adds GIF output and SVG export.",
+    "link": "https://openai.com/index/introducing-images-2-6/"
+  },
+  {
+    "id": "openai-gpt6cyber-2026",
+    "provider": "OpenAI",
+    "model": "GPT-6 Cyber",
+    "releaseDate": "2026-11-05",
+    "notes": "A cybersecurity-focused version of GPT-6 for vetted security teams in the premium tier of OpenAI's Daybreak program, built to help find and fix software vulnerabilities.",
+    "link": "https://openai.com/index/introducing-gpt-6-cyber/"
+  },
+  {
+    "id": "meta-muse-wonder-specialized-models-2026",
+    "provider": "Meta",
+    "model": "Muse Wonder-Trained Specialized Models",
+    "releaseDate": "2026-11-06",
+    "notes": "Meta is rolling out new specialized models, trained using its frontier Muse Wonder model, to everyone using Muse and Meta AI. They bring Active Memory and Active Focus, so the assistant is less likely to forget important details and better at staying on task.",
+    "link": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai"
+  },
+  {
+    "id": "anthropic-claude-fable52-mythos52-2026",
+    "provider": "Anthropic",
+    "model": "Claude Fable 5.2 & Claude Mythos 5.2",
+    "releaseDate": "2026-11-09",
+    "notes": "Anthropic's most capable models for demanding technical work get faster and better at coding, reasoning and vision, and Fable 5.2 is cheaper than 5.1. Fable 5.2 is available on paid Claude plans and the API, while Mythos 5.2 stays limited to vetted cybersecurity and life sciences organizations.",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+    "id": "google-gemini4-carbon-ga-2026",
+    "provider": "Google",
+    "model": "Gemini 4 Carbon",
+    "releaseDate": "2026-11-10",
+    "notes": "Google's most powerful model moves beyond its limited cyber-defender preview to Google AI Ultra subscribers in the Gemini app, Antigravity and AI Mode in Search, and to developers in the Gemini API and Google AI Studio.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  {
+    "id": "google-search-november-2026-core-update",
+    "provider": "Google Search",
+    "model": "November 2026 Core Update",
+    "releaseDate": "2026-11-10",
+    "notes": "Google's third broad core update of 2026 began rolling out globally on November 10 and was expected to take about two weeks, landing just before Black Friday. Google advises waiting until it finishes before judging ranking changes in Search Console.",
+    "link": "https://www.seroundtable.com/google-november-2026-core-update-42504.html"
+  },
+  {
+    "id": "google-gemini4-hydrogen-2026",
+    "provider": "Google",
+    "model": "Gemini 4 Hydrogen",
+    "releaseDate": "2026-11-12",
+    "notes": "The fast, lower-cost member of Google's Gemini 4 family and now the default model in AI Mode, in what Google calls its biggest model upgrade to Search yet. It better understands multi-part questions, specific instructions and typos, and surfaces a wider range of websites.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "aiModeDefault": true
+  },
+  {
+    "id": "google-search-ai-mode-temporary-threads-2026",
+    "provider": "Google Search",
+    "model": "AI Mode Temporary Threads",
+    "releaseDate": "2026-11-17",
+    "notes": "A private, incognito-style option in AI Mode: conversations in a temporary thread aren't saved to search history and don't shape future recommendations. Rolling out on desktop and mobile browsers in every language AI Mode supports.",
+    "link": "https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/"
+  },
+  {
+    "id": "openai-gpt62-astra-sol-2026",
+    "provider": "OpenAI",
+    "model": "GPT-6.2 Astra & GPT-6.2 Sol",
+    "releaseDate": "2026-11-17",
+    "notes": "Upgrades to OpenAI's two main models: Astra stays the pick for the hardest projects and is now cheaper in the API, while Sol is the low-cost option for everyday coding and writing. Available in ChatGPT Work and Codex on paid plans and in the API.",
+    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+  },
+  {
+    "id": "google-gemini4-neon-2026",
+    "provider": "Google",
+    "model": "Gemini 4 Neon",
+    "releaseDate": "2026-11-18",
+    "notes": "The middle model in Google's Gemini 4 family, balancing Carbon's depth with Hydrogen's speed for coding, knowledge work and science. Available to Google AI Pro and Ultra subscribers in the Gemini app and Antigravity, and to developers in the paid Gemini API and Google AI Studio.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+    "id": "google-search-ai-mode-homepage-sidebar-2026",
+    "provider": "Google Search",
+    "model": "AI Mode Sidebar on Google Homepage",
+    "releaseDate": "2026-11-19",
+    "notes": "The Google homepage on desktop now has a collapsible sidebar listing your recent AI Mode searches, so you can pick a conversation back up, start a new thread or search past ones. Rolling out globally; resuming past searches needs search history turned on.",
+    "link": "https://www.seroundtable.com/google-search-rolls-out-ai-mode-sidebar-42580.html"
+  },
+  {
+    "id": "openai-gpt62-sol-chatgpt-chat-2026",
+    "provider": "OpenAI",
+    "model": "GPT-6.2 Sol in ChatGPT Chat",
+    "releaseDate": "2026-11-23",
+    "notes": "A chat-tuned version of GPT-6.2 Sol is now the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. It is better at reading details in photos, comparing options found on the web, and offering useful follow-ups like watching for a price drop. Free and Go users stay on GPT-6 Luna for now.",
+    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   }
 ]
