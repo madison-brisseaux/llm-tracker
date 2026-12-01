@@ -1321,5 +1321,21 @@
     "releaseDate": "2026-11-23",
     "notes": "A chat-tuned version of GPT-6.2 Sol is now the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. It is better at reading details in photos, comparing options found on the web, and offering useful follow-ups like watching for a price drop. Free and Go users stay on GPT-6 Luna for now.",
     "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+    "id": "meta-muse-ember-2026",
+    "provider": "Meta",
+    "model": "Muse Ember",
+    "releaseDate": "2026-11-09",
+    "notes": "Meta's smallest and cheapest Muse model, built to handle the repetitive, high-volume steps inside AI agents. Meta suggests pairing it with Muse Wonder, which does the planning while Ember does the bulk work.",
+    "link": "https://research.meta.ai/blog/muse-ember"
+  },
+  {
+    "id": "google-search-ai-mode-personal-intelligence-drive-wallet-2026",
+    "provider": "Google Search",
+    "model": "AI Mode Personal Intelligence — Drive, Wallet & Gemini App",
+    "releaseDate": "2026-11-23",
+    "notes": "AI Mode can now draw on Google Drive, Google Wallet, and the Gemini app for more personalized answers, and a new Personalization icon shows which context was used. AI Overviews and AI Mode will also tailor some answers to a person's recent searches.",
+    "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
   }
 ]

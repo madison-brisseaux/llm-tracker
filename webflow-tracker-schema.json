@@ -99,7 +99,7 @@
           "name": "What is the latest AI model from Meta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The latest Meta release in this tracker is Muse Wonder-Trained Specialized Models, released Nov 6, 2026. Meta is rolling out new specialized models, trained using its frontier Muse Wonder model, to everyone using Muse and Meta AI. They bring Active Memory and Active Focus, so the assistant is less likely to forget important details and better at staying on task."
+            "text": "The latest Meta release in this tracker is Muse Ember, released Nov 9, 2026. Meta's smallest and cheapest Muse model, built to handle the repetitive, high-volume steps inside AI agents. Meta suggests pairing it with Muse Wonder, which does the planning while Ember does the bulk work."
           }
         },
         {
@@ -123,7 +123,7 @@
           "name": "How many AI models does the tracker cover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The tracker currently covers 164 model releases and AI-search updates from OpenAI, Anthropic, Google, Meta, and DeepSeek."
+            "text": "The tracker currently covers 166 model releases and AI-search updates from OpenAI, Anthropic, Google, Meta, and DeepSeek."
           }
         },
         {
