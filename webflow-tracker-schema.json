@@ -7,8 +7,8 @@
       "name": "AI Model Release Tracker",
       "description": "A comprehensive, daily-updated dataset of AI language model releases from OpenAI, Anthropic, Google, Meta, DeepSeek, and more.",
       "url": "https://www.evertune.ai/resources/ai-model-tracker",
-      "dateModified": "2026-12-01T00:00:00Z",
-      "temporalCoverage": "2023-11-02/2026-11-23",
+      "dateModified": "2026-12-03T00:00:00Z",
+      "temporalCoverage": "2023-11-02/2026-12-02",
       "isAccessibleForFree": true,
       "creator": {
         "@type": "Organization",
@@ -67,7 +67,15 @@
           "name": "What is the most recent AI model release?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The most recent tracked release is OpenAI GPT-6.2 Sol in ChatGPT Chat, released Nov 23, 2026. A chat-tuned version of GPT-6.2 Sol is now the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. It is better at reading details in photos, comparing options found on the web, and offering useful follow-ups like watching for a price drop. Free and Go users stay on GPT-6 Luna for now."
+            "text": "The most recent tracked release is Google Gemini 4 Live & Gemini 4 Live Translate, released Dec 2, 2026. Google's new real-time voice models: Gemini 4 Live makes spoken conversations in the Gemini app noticeably faster and more natural, and is coming to Search. Gemini 4 Live Translate brings live speech translation in 70+ languages to Google Translate, Meet and the Gemini Live API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the latest AI model from Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The latest Google release in this tracker is Gemini 4 Live & Gemini 4 Live Translate, released Dec 2, 2026. Google's new real-time voice models: Gemini 4 Live makes spoken conversations in the Gemini app noticeably faster and more natural, and is coming to Search. Gemini 4 Live Translate brings live speech translation in 70+ languages to Google Translate, Meet and the Gemini Live API."
           }
         },
         {
@@ -76,14 +84,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The latest OpenAI release in this tracker is GPT-6.2 Sol in ChatGPT Chat, released Nov 23, 2026. A chat-tuned version of GPT-6.2 Sol is now the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. It is better at reading details in photos, comparing options found on the web, and offering useful follow-ups like watching for a price drop. Free and Go users stay on GPT-6 Luna for now."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the latest AI model from Google?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The latest Google release in this tracker is Gemini 4 Neon, released Nov 18, 2026. The middle model in Google's Gemini 4 family, balancing Carbon's depth with Hydrogen's speed for coding, knowledge work and science. Available to Google AI Pro and Ultra subscribers in the Gemini app and Antigravity, and to developers in the paid Gemini API and Google AI Studio."
           }
         },
         {
@@ -123,7 +123,7 @@
           "name": "How many AI models does the tracker cover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The tracker currently covers 166 model releases and AI-search updates from OpenAI, Anthropic, Google, Meta, and DeepSeek."
+            "text": "The tracker currently covers 168 model releases and AI-search updates from OpenAI, Anthropic, Google, Meta, and DeepSeek."
           }
         },
         {

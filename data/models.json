@@ -1337,5 +1337,21 @@
     "releaseDate": "2026-11-23",
     "notes": "AI Mode can now draw on Google Drive, Google Wallet, and the Gemini app for more personalized answers, and a new Personalization icon shows which context was used. AI Overviews and AI Mode will also tailor some answers to a person's recent searches.",
     "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
+  },
+  {
+    "id": "google-gemini4-live-translate-2026",
+    "provider": "Google",
+    "model": "Gemini 4 Live & Gemini 4 Live Translate",
+    "releaseDate": "2026-12-02",
+    "notes": "Google's new real-time voice models: Gemini 4 Live makes spoken conversations in the Gemini app noticeably faster and more natural, and is coming to Search. Gemini 4 Live Translate brings live speech translation in 70+ languages to Google Translate, Meet and the Gemini Live API.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "id": "google-search-favorites-ai-click-data-2026",
+    "provider": "Google Search",
+    "model": "Favorites in Search & AI Mode + AI Click Data in Search Console",
+    "releaseDate": "2026-12-01",
+    "notes": "Google merged Preferred Sources and Discover Follows into a single Favorites setting that surfaces people's chosen sites more in Top Stories, Discover, AI Overviews and AI Mode, with a badge on favorited sites in AI answers. Search Console now also shows clicks and click-through rates from AI Overviews and AI Mode, not just impressions.",
+    "link": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
   }
 ]
