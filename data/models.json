@@ -1353,5 +1353,13 @@
     "releaseDate": "2026-12-01",
     "notes": "Google merged Preferred Sources and Discover Follows into a single Favorites setting that surfaces people's chosen sites more in Top Stories, Discover, AI Overviews and AI Mode, with a badge on favorited sites in AI answers. Search Console now also shows clicks and click-through rates from AI Overviews and AI Mode, not just impressions.",
     "link": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+    "id": "google-search-ai-mode-gemini4-neon-2026",
+    "provider": "Google Search",
+    "model": "Gemini 4 Neon in AI Mode",
+    "releaseDate": "2026-12-04",
+    "notes": "Google AI Pro and Ultra subscribers worldwide can now pick Gemini 4 Neon from the model dropdown in AI Mode for tougher, multi-step questions. AI Mode still defaults to Gemini 4 Hydrogen for everyone else.",
+    "link": "https://x.com/Google/status/2128672364518887798"
   }
 ]
